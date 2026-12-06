@@ -25,3 +25,7 @@ dt{font-weight:700}dd{margin:0 0 .5rem 0}
 .leaf{transform-box:fill-box;transform-origin:center;animation:grow .6s ease-out both}
 .l2{animation-delay:.6s}.l3{animation-delay:1.2s}.l4{animation-delay:1.8s}.l5{animation-delay:2.4s}
 @keyframes grow{from{transform:scale(0)}to{transform:scale(1)}}
+.lead{font-size:1.15rem}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.features section{background:var(--muted);border-radius:.5rem;padding:.25rem 1rem}
+h3{margin:.75rem 0 .25rem}
