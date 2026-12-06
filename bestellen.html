@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestellen | Studyomos</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header>
+<a class="brand" href="index.html"><img src="assets/logo-wortbildmarke.svg" alt="Studyomos Startseite" width="160" height="48"></a>
+<nav aria-label="Hauptnavigation"><ul><li><a href="index.html#funktionen">Funktionen</a></li><li><a href="index.html#preise">Preise</a></li><li><a href="about.html">Über uns</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1">
+<h1>Bestellen</h1>
+<p>Dieser Shop ist eine Demo. Bestellungen werden nur simuliert, und dabei speichern oder versenden wir keine Daten.</p>
+<form action="#" onsubmit="document.getElementById('msg').textContent='Danke, das ist nur eine Demo. Es wurde nichts bestellt.';return false;">
+<p><label for="plan">Tarif</label><br><select id="plan" name="plan"><option>Basis, kostenlos</option><option selected>Plus monatlich, 4,99 EUR</option><option>Plus jährlich, 49,00 EUR</option></select></p>
+<p><label for="email">E-Mail-Adresse</label><br>
+<input id="email" name="email" type="email" autocomplete="email" required></p>
+<p><input id="agb" type="checkbox" required> <label for="agb">Ich habe die <a href="lizenz.html">Lizenzbedingungen</a> und die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label></p>
+<p><input id="fagg" type="checkbox"> <label for="fagg">Nur bei Plus: Ich verlange ausdrücklich, dass Studyomos Plus sofort freigeschaltet wird, und weiß, dass mein Rücktrittsrecht damit erlischt (§ 18 Abs. 1 Z 11 FAGG).</label></p>
+<button class="btn" type="submit">Zahlungspflichtig bestellen (Demo)</button>
+<p id="msg" role="status"></p>
+</form>
+<p><a href="index.html#preise">Zurück zu den Tarifen</a></p>
+<script>if(new URLSearchParams(location.search).get("tarif")==="basis")document.getElementById("plan").selectedIndex=0;</script>
+</main>
+<footer><nav aria-label="Rechtliches"><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="lizenz.html">Lizenz</a></li><li><a href="barrierefreiheit.html">Barrierefreiheit</a></li><li><a href="urheberrecht.html">Medien &amp; Lizenzen</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav><p>&copy; 2026 Studyomos</p></footer>
+</body>
+</html>
